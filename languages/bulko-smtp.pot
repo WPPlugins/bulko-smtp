@@ -1,0 +1,455 @@
+# Copyright (C) 2026 BuildTM LLC
+# This file is distributed under the GPLv2 or later.
+msgid ""
+msgstr ""
+"Content-Transfer-Encoding: 8bit\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"MIME-Version: 1.0\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"POT-Creation-Date: 2026-12-07T08:30:52+00:00\n"
+"Project-Id-Version: Bulko SMTP 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/bulko-smtp\n"
+"X-Domain: bulko-smtp\n"
+"X-Generator: WP-CLI 3.0.1\n"
+
+#. Plugin Name of the plugin
+#: bulko-smtp.php:3
+#: includes/class-bulko-smtp-admin.php:57
+#: includes/class-bulko-smtp-admin.php:58
+#: includes/class-bulko-smtp-admin.php:293
+msgid "Bulko SMTP"
+msgstr ""
+
+#. Plugin URI of the plugin
+#: bulko-smtp.php:4
+msgid "https://bulko.io/en/smtp-relay/wordpress/"
+msgstr ""
+
+#. Description of the plugin
+#: bulko-smtp.php:5
+msgid "Send WordPress email through the Bulko SMTP relay. Includes a test email tool, a send log and a sending domain check."
+msgstr ""
+
+#. Author of the plugin
+#: bulko-smtp.php:9
+msgid "BuildTM LLC"
+msgstr ""
+
+#. Author URI of the plugin
+#: bulko-smtp.php:10
+msgid "https://bulko.io/"
+msgstr ""
+
+#: includes/class-bulko-smtp-admin.php:102
+msgid "Settings"
+msgstr ""
+
+#. translators: %s: link to the plugin settings page.
+#: includes/class-bulko-smtp-admin.php:132
+#, php-format
+msgid "Bulko SMTP is installed but not set up yet. Open the %s and enter your SMTP username and password."
+msgstr ""
+
+#: includes/class-bulko-smtp-admin.php:133
+msgid "settings page"
+msgstr ""
+
+#: includes/class-bulko-smtp-admin.php:138
+msgid "Dismiss"
+msgstr ""
+
+#: includes/class-bulko-smtp-admin.php:152
+#: includes/class-bulko-smtp-admin.php:286
+msgid "You do not have permission to do this."
+msgstr ""
+
+#: includes/class-bulko-smtp-admin.php:187
+msgid "Enter a valid recipient address."
+msgstr ""
+
+#: includes/class-bulko-smtp-admin.php:299
+msgid "Connection"
+msgstr ""
+
+#. translators: 1: link to pricing, 2: link to the WordPress guide.
+#: includes/class-bulko-smtp-admin.php:305
+#, php-format
+msgid "You need a Bulko account with SMTP Access. Packages start at USD 5 for 5,000 emails, paid once, and credits do not expire. There is no free SMTP trial. See %1$s or the %2$s."
+msgstr ""
+
+#: includes/class-bulko-smtp-admin.php:306
+msgid "pricing"
+msgstr ""
+
+#: includes/class-bulko-smtp-admin.php:307
+msgid "WordPress setup guide"
+msgstr ""
+
+#: includes/class-bulko-smtp-admin.php:321
+msgid "Send through Bulko"
+msgstr ""
+
+#: includes/class-bulko-smtp-admin.php:325
+msgid "Route all email sent by WordPress through smtp.bulko.io"
+msgstr ""
+
+#: includes/class-bulko-smtp-admin.php:330
+msgid "SMTP username"
+msgstr ""
+
+#: includes/class-bulko-smtp-admin.php:334
+msgid "Set by BULKO_SMTP_USER in wp-config.php."
+msgstr ""
+
+#: includes/class-bulko-smtp-admin.php:337
+#: includes/class-bulko-smtp-admin.php:352
+msgid "From the Bulko dashboard, SMTP Access page."
+msgstr ""
+
+#: includes/class-bulko-smtp-admin.php:342
+msgid "SMTP password"
+msgstr ""
+
+#: includes/class-bulko-smtp-admin.php:345
+msgid "Set by BULKO_SMTP_PASS in wp-config.php."
+msgstr ""
+
+#: includes/class-bulko-smtp-admin.php:351
+msgid "A password is saved. Leave this field empty to keep it."
+msgstr ""
+
+#: includes/class-bulko-smtp-admin.php:359
+msgid "Port and encryption"
+msgstr ""
+
+#: includes/class-bulko-smtp-admin.php:370
+msgid "Sender"
+msgstr ""
+
+#: includes/class-bulko-smtp-admin.php:373
+msgid "From email"
+msgstr ""
+
+#: includes/class-bulko-smtp-admin.php:376
+msgid "Must be on a domain you have verified in Bulko. Bulko does not send from other domains."
+msgstr ""
+
+#: includes/class-bulko-smtp-admin.php:380
+msgid "From name"
+msgstr ""
+
+#: includes/class-bulko-smtp-admin.php:386
+msgid "Force From"
+msgstr ""
+
+#: includes/class-bulko-smtp-admin.php:390
+msgid "Always use the From email and name above, even when another plugin sets its own"
+msgstr ""
+
+#: includes/class-bulko-smtp-admin.php:392
+msgid "Without this, the From values above replace only the WordPress defaults (wordpress@yoursite and \"WordPress\")."
+msgstr ""
+
+#: includes/class-bulko-smtp-admin.php:397
+#: includes/class-bulko-smtp-admin.php:664
+msgid "Email log"
+msgstr ""
+
+#: includes/class-bulko-smtp-admin.php:400
+msgid "Keep a log"
+msgstr ""
+
+#: includes/class-bulko-smtp-admin.php:404
+msgid "Store recipient, subject and status of recent emails in the database"
+msgstr ""
+
+#: includes/class-bulko-smtp-admin.php:409
+msgid "Entries to keep"
+msgstr ""
+
+#: includes/class-bulko-smtp-admin.php:412
+msgid "Older entries are deleted automatically. Between 10 and 1000."
+msgstr ""
+
+#: includes/class-bulko-smtp-admin.php:417
+msgid "Balance check (optional)"
+msgstr ""
+
+#: includes/class-bulko-smtp-admin.php:420
+msgid "Bulko API key"
+msgstr ""
+
+#: includes/class-bulko-smtp-admin.php:426
+msgid "A key is saved. Leave this field empty to keep it."
+msgstr ""
+
+#: includes/class-bulko-smtp-admin.php:427
+msgid "Only needed to show your remaining credits here. Sending does not use it. The plugin contacts the Bulko API only when you press the balance button."
+msgstr ""
+
+#: includes/class-bulko-smtp-admin.php:433
+msgid "Remove the saved API key"
+msgstr ""
+
+#: includes/class-bulko-smtp-admin.php:441
+msgid "Advanced"
+msgstr ""
+
+#: includes/class-bulko-smtp-admin.php:444
+msgid "SMTP host override"
+msgstr ""
+
+#: includes/class-bulko-smtp-admin.php:447
+msgid "Leave empty. Only change this if Bulko support tells you to, or to test against a local mail catcher."
+msgstr ""
+
+#: includes/class-bulko-smtp-admin.php:475
+msgid "Active. WordPress email is sent through Bulko."
+msgstr ""
+
+#: includes/class-bulko-smtp-admin.php:478
+msgid "Not set up. Enter your SMTP username and password below."
+msgstr ""
+
+#: includes/class-bulko-smtp-admin.php:481
+msgid "Credentials are saved, but sending through Bulko is turned off."
+msgstr ""
+
+#: includes/class-bulko-smtp-admin.php:499
+msgid "Send a test email"
+msgstr ""
+
+#: includes/class-bulko-smtp-admin.php:504
+msgid "Send to"
+msgstr ""
+
+#: includes/class-bulko-smtp-admin.php:506
+msgid "Send test email"
+msgstr ""
+
+#: includes/class-bulko-smtp-admin.php:508
+msgid "Save your settings first. The test uses the saved values."
+msgstr ""
+
+#. translators: %s: recipient email address.
+#: includes/class-bulko-smtp-admin.php:517
+#, php-format
+msgid "Success. The Bulko relay accepted the message for %s. Check that inbox. Acceptance by the relay is not a guarantee of inbox placement."
+msgstr ""
+
+#: includes/class-bulko-smtp-admin.php:523
+msgid "The test email failed."
+msgstr ""
+
+#: includes/class-bulko-smtp-admin.php:530
+msgid "SMTP transcript"
+msgstr ""
+
+#: includes/class-bulko-smtp-admin.php:546
+msgid "Sending domain"
+msgstr ""
+
+#. translators: %s: From email address.
+#: includes/class-bulko-smtp-admin.php:552
+#, php-format
+msgid "Current From address: %s"
+msgstr ""
+
+#. translators: 1: From domain, 2: site domain.
+#: includes/class-bulko-smtp-admin.php:565
+#, php-format
+msgid "The From domain (%1$s) is different from this site's domain (%2$s). That works only if %1$s is verified in your Bulko account."
+msgstr ""
+
+#: includes/class-bulko-smtp-admin.php:574
+msgid "Bulko sends only from a domain you have verified: a DKIM record (selector bk1) and a Return-Path CNAME (bnc). A DMARC record is recommended."
+msgstr ""
+
+#: includes/class-bulko-smtp-admin.php:575
+msgid "How to verify your domain"
+msgstr ""
+
+#: includes/class-bulko-smtp-admin.php:580
+msgid "Check DNS records"
+msgstr ""
+
+#: includes/class-bulko-smtp-admin.php:581
+msgid "Uses this server's own DNS resolver. No outside service is called. New records can take time to appear."
+msgstr ""
+
+#: includes/class-bulko-smtp-admin.php:586
+msgid "DNS lookups are not available on this server (dns_get_record is disabled)."
+msgstr ""
+
+#: includes/class-bulko-smtp-admin.php:589
+msgid "Record"
+msgstr ""
+
+#: includes/class-bulko-smtp-admin.php:589
+msgid "Result"
+msgstr ""
+
+#: includes/class-bulko-smtp-admin.php:606
+msgid "Not found"
+msgstr ""
+
+#: includes/class-bulko-smtp-admin.php:608
+msgid "Found"
+msgstr ""
+
+#: includes/class-bulko-smtp-admin.php:625
+msgid "Balance"
+msgstr ""
+
+#: includes/class-bulko-smtp-admin.php:629
+msgid "Check remaining credits"
+msgstr ""
+
+#: includes/class-bulko-smtp-admin.php:630
+msgid "Sends one request to bulko.io using your API key."
+msgstr ""
+
+#: includes/class-bulko-smtp-admin.php:637
+msgid "This account has unlimited email credits."
+msgstr ""
+
+#. translators: %s: number of email credits.
+#: includes/class-bulko-smtp-admin.php:642
+#, php-format
+msgid "Remaining email credits: %s"
+msgstr ""
+
+#: includes/class-bulko-smtp-admin.php:666
+msgid "The log was cleared."
+msgstr ""
+
+#: includes/class-bulko-smtp-admin.php:669
+msgid "Logging is turned off. New emails are not recorded."
+msgstr ""
+
+#: includes/class-bulko-smtp-admin.php:672
+msgid "No emails logged yet."
+msgstr ""
+
+#: includes/class-bulko-smtp-admin.php:677
+msgid "Time"
+msgstr ""
+
+#: includes/class-bulko-smtp-admin.php:678
+msgid "To"
+msgstr ""
+
+#: includes/class-bulko-smtp-admin.php:679
+msgid "Subject"
+msgstr ""
+
+#: includes/class-bulko-smtp-admin.php:680
+msgid "Status"
+msgstr ""
+
+#: includes/class-bulko-smtp-admin.php:681
+msgid "Error"
+msgstr ""
+
+#: includes/class-bulko-smtp-admin.php:690
+msgid "Failed"
+msgstr ""
+
+#: includes/class-bulko-smtp-admin.php:690
+msgid "Sent"
+msgstr ""
+
+#: includes/class-bulko-smtp-admin.php:699
+msgid "Clear log"
+msgstr ""
+
+#: includes/class-bulko-smtp-api.php:36
+msgid "No API key is saved."
+msgstr ""
+
+#: includes/class-bulko-smtp-api.php:60
+msgid "Bulko did not accept this API key (401). Create a new key in the dashboard."
+msgstr ""
+
+#: includes/class-bulko-smtp-api.php:64
+msgid "Too many requests. Try again in a minute."
+msgstr ""
+
+#. translators: %d: HTTP status code.
+#: includes/class-bulko-smtp-api.php:69
+#, php-format
+msgid "Unexpected answer from the Bulko API (HTTP %d)."
+msgstr ""
+
+#: includes/class-bulko-smtp-diagnostics.php:53
+msgid "Bulko SMTP is not active. Enter your SMTP username and password and turn on \"Send through Bulko\", then save the settings."
+msgstr ""
+
+#. translators: %s: site name.
+#: includes/class-bulko-smtp-diagnostics.php:63
+#, php-format
+msgid "Bulko SMTP test from %s"
+msgstr ""
+
+#. translators: %s: site URL.
+#: includes/class-bulko-smtp-diagnostics.php:68
+#, php-format
+msgid ""
+"This is a test email sent by the Bulko SMTP plugin on %s.\n"
+"\n"
+"If you can read this, WordPress can hand mail to the Bulko relay."
+msgstr ""
+
+#: includes/class-bulko-smtp-diagnostics.php:82
+msgid "The mail could not be sent."
+msgstr ""
+
+#: includes/class-bulko-smtp-diagnostics.php:104
+msgid "Bulko rejected the message content (554 5.7.1). The AI content filter blocks messages that look like phishing or malware. No credit is used for rejected messages. Check the subject and body of the email."
+msgstr ""
+
+#: includes/class-bulko-smtp-diagnostics.php:107
+msgid "Wrong credentials (535). Copy the SMTP username (smtp_...) and password again from the Bulko dashboard, SMTP Access page."
+msgstr ""
+
+#: includes/class-bulko-smtp-diagnostics.php:110
+msgid "The sender address was refused (550/553). Bulko sends only from your own verified domain. Verify the domain of your From address in Bulko (DKIM and Return-Path records) and use a From address on that domain."
+msgstr ""
+
+#: includes/class-bulko-smtp-diagnostics.php:113
+msgid "The server could not reach smtp.bulko.io. Your host probably blocks this port. Choose port 2525 (STARTTLS) in the settings and try again. If it still fails, ask your hosting provider to allow outgoing SMTP connections."
+msgstr ""
+
+#: includes/class-bulko-smtp-diagnostics.php:116
+msgid "The relay refused the message for now. The SMTP account may have reached its daily limit (2,000 emails per day by default) or may have no credits left. Check your Bulko dashboard."
+msgstr ""
+
+#: includes/class-bulko-smtp-diagnostics.php:119
+msgid "The secure connection failed. Port 465 needs SSL/TLS, ports 587 and 2525 need STARTTLS. Make sure the port and the encryption in the settings belong together."
+msgstr ""
+
+#: includes/class-bulko-smtp-diagnostics.php:121
+msgid "No specific hint for this error. Open the SMTP transcript below for the full conversation with the server."
+msgstr ""
+
+#: includes/class-bulko-smtp-settings.php:149
+msgid "587 with STARTTLS (default)"
+msgstr ""
+
+#: includes/class-bulko-smtp-settings.php:150
+msgid "465 with SSL/TLS"
+msgstr ""
+
+#: includes/class-bulko-smtp-settings.php:151
+msgid "2525 with STARTTLS (use if 587 is blocked)"
+msgstr ""
+
+#: includes/class-bulko-smtp-diagnostics.php
+msgid "The relay asked for a login (530 Authentication required). Make sure the SMTP username and password are filled in and that authentication is not switched off by another plugin."
+msgstr ""
+
+#: includes/class-bulko-smtp-diagnostics.php
+msgid "The recipient is on your suppression list (550 5.1.1), for example after a hard bounce, complaint or unsubscribe. Bulko does not send to suppressed addresses. Try a different recipient."
+msgstr ""

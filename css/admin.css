@@ -1,0 +1,15 @@
+.bulko-smtp .bulko-smtp-advanced { margin: 1em 0; }
+.bulko-smtp .bulko-smtp-advanced summary { cursor: pointer; font-weight: 600; }
+.bulko-smtp .bulko-smtp-transcript { margin: 1em 0; }
+.bulko-smtp .bulko-smtp-transcript summary { cursor: pointer; }
+.bulko-smtp .bulko-smtp-transcript pre { background: #1d2327; color: #f0f0f1; padding: 12px; overflow: auto; max-height: 360px; white-space: pre-wrap; word-break: break-all; }
+.bulko-smtp .bulko-smtp-status-failed { color: #b32d2e; font-weight: 600; }
+.bulko-smtp .bulko-smtp-status-sent { color: #1e6b2e; }
+.bulko-smtp .bulko-smtp-dns { max-width: 900px; margin-top: 1em; }
+.bulko-smtp .bulko-smtp-log { margin-top: 1em; }
+.bulko-smtp .bulko-smtp-clear { margin-top: 1em; }
+.bulko-smtp .notice.inline { margin: 1em 0; }
+.bulko-smtp .bulko-smtp-dns { table-layout: fixed; width: 100%; }
+.bulko-smtp .bulko-smtp-dns td:first-child, .bulko-smtp .bulko-smtp-dns th:first-child { width: 32%; }
+.bulko-smtp .bulko-smtp-dns code { white-space: normal; word-break: break-all; }
+.bulko-smtp form .description { margin-left: 8px; vertical-align: middle; }
